@@ -16,6 +16,7 @@ British attempts to disarm the Massachusetts militia at Concord in April 1775 le
 ```
 **Code**
 ```
+# Task 1
 text_file = open('Prob1.txt','r')  # Opening the text file
 
 data = text_file.read()  # Reading the text file
@@ -45,6 +46,7 @@ Write a Python program to check if a string contains all letters of the alphabet
 
 **Code**
 ```
+# Task 2
 alphabet = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']  # The alphabets
 
 str_example = 'abccddefghijklmmmnnopqrstuvwxyz'  # Example string
@@ -66,6 +68,7 @@ Write a Python program to find those numbers which are divisible by 5 and multip
 
 **Code**
 ```
+# Task 3
 ROI = list(range(700,1701))  # The range of integers
 
 numbers = []  # Numbers that fulfill conditions
