@@ -61,3 +61,25 @@ abccddefghijklmmmnnopqrstuvwxyz
 
 Process finished with exit code 0
 ```
+# **Task 3**:
+Write a Python program to find those numbers which are divisible by 5 and multiple of 2, between 700 and 1700.
+
+**Code**
+```
+ROI = list(range(700,1701))  # The range of integers
+
+numbers = []  # Numbers that fulfill conditions
+
+# Checking for condition fulfilment
+for i in ROI:
+    if ((i%5==0) & (i%2==0)):
+        numbers.append(i)
+
+print(numbers)
+```
+**Code output:**
+```
+[700, 710, 720, 730, 740, 750, 760, 770, 780, 790, 800, 810, 820, 830, 840, 850, 860, 870, 880, 890, 900, 910, 920, 930, 940, 950, 960, 970, 980, 990, 1000, 1010, 1020, 1030, 1040, 1050, 1060, 1070, 1080, 1090, 1100, 1110, 1120, 1130, 1140, 1150, 1160, 1170, 1180, 1190, 1200, 1210, 1220, 1230, 1240, 1250, 1260, 1270, 1280, 1290, 1300, 1310, 1320, 1330, 1340, 1350, 1360, 1370, 1380, 1390, 1400, 1410, 1420, 1430, 1440, 1450, 1460, 1470, 1480, 1490, 1500, 1510, 1520, 1530, 1540, 1550, 1560, 1570, 1580, 1590, 1600, 1610, 1620, 1630, 1640, 1650, 1660, 1670, 1680, 1690, 1700]
+
+Process finished with exit code 0
+```
