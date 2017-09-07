@@ -8,6 +8,6 @@ Read a file which includes at least two paragraphs. Calculate the word frequency
 6. Finally, you will have a file which includes all the words with their counts, ex:
 {“Is”: 5, “politics”:3, “country”:1, …}    
 
-**Screenshot:**
+```Text file read
 
 
