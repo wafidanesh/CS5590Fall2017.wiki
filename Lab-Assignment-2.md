@@ -24,3 +24,26 @@ Sample output:
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%202/Prob_2.jpg)
 
+# Task 3
+
+Write a python program to create any one of the following management systems. You can also pick one of your own.
+a. Library Management System (should have classes for Person, Student, Librarian, Book etc.)
+b. Airline Booking Reservation System (classes for Flight,Person,Employee,Passenger etc.)
+c. Hotel Reservation System (classes for Room,Occupants,Employee etc.)
+d. Student Enrollment System (classes for Student,System,Grades etc.)
+e. Expense Tracker System (classes for Expense, Transaction Category etc.)
+
+Prerequisites:
+Your code should have at least five classes.
+Your code should have _init_ constructor in all the classes
+Your code should show inheritance at least once
+Your code should have one super call
+Use of self is required
+Use at least one private data member in your code.
+Use multiple Inheritance at least once
+Create instances of all classes and show the relationship between them.
+Your submission code should point out where all these things are present.
+
+### The following is the screenshot showing the code and the corresponding output
+**Screenshot**
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%202/Prob_3.jpg)
