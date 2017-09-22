@@ -47,3 +47,10 @@ Your submission code should point out where all these things are present.
 ### The following is the screenshot showing the code and the corresponding output
 **Screenshot**
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%202/Prob_3.jpg)
+
+# Task 4
+Using Numpy create random vector of size 15 and replace the maximum value by 100.
+
+### The following is the screenshot showing the code and the corresponding output
+**Screenshot**
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%202/Prob_4.jpg)
