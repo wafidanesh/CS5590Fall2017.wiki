@@ -15,3 +15,7 @@ Solve T Shirt size problem as illustrated in class using k means clustering meth
 The overall code was kept the same, except for the Simulate_Clusters() function which was modified. Below is the screenshot of the modified Simulate_Clusters() function
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Screenshot_Task_2_code.jpg)
+
+The parameters for the clustering function are as given in the screenshot below:
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Parameters_Task2.jpg)
