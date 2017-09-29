@@ -4,7 +4,7 @@ Create linear regression model for the following table using numpy only. Plot th
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_1_table.jpg)
 
 **Screenshot of the code execution**
-
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/I1.jpg)
 
 The linear regression fit obtained is:
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Linear_Regression_Fit.jpeg)
