@@ -19,3 +19,12 @@ The overall code was kept the same, except for the Simulate_Clusters() function 
 The parameters for the clustering function are as given in the screenshot below:
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Parameters_Task2.jpg)
+
+Outputs at each iteration are given below:
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_1.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_2.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_3.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_4.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_5.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_6.jpeg)
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Task_2_plot_7.jpeg)
