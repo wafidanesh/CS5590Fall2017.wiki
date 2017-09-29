@@ -9,3 +9,9 @@ Create linear regression model for the following table using numpy only. Plot th
 The linear regression fit obtained is:
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Linear_Regression_Fit.jpeg)
 
+# Task 2
+Solve T Shirt size problem as illustrated in class using k means clustering method.
+
+The overall code was kept the same, except for the Simulate_Clusters() function which was modified. Below is the screenshot of the modified Simulate_Clusters() function
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/ICE_5/Screenshot_Task_2_code.jpg)
