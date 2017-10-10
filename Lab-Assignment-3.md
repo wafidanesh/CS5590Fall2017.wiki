@@ -87,3 +87,47 @@ Implement SVM classification,
 8. Report your view if changing the kernel affect the accuracy of your model
 
 ### Solution:
+We have used the wisconsin breast cancer dataset to implement our SVM on. The code for our implementation is given below.
+
+`from sklearn.datasets import load_breast_cancer`
+`from sklearn import metrics`
+`from sklearn.cross_validation import train_test_split`
+`from sklearn import svm`
+
+`# Loading the dataset`
+`breastcancerdataset = load_breast_cancer()`
+
+`# Obtaining observations and responses`
+`x = breastcancerdataset.data`
+`y = breastcancerdataset.target`
+
+`# Splitting the dataset into train and test sets`
+`x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2)`
+
+`# Creating the linear model`
+`linear_model = svm.SVC(kernel='linear')`
+
+`# Model fit and testing`
+`lin_fit = linear_model.fit(x_train,y_train)`
+
+`# Prediction with test data`
+`lin_pred = lin_fit.predict(x_test)`
+
+`# Calculating the accuracy`
+`print(metrics.accuracy_score(y_test,lin_pred))`
+
+`# Creating the rbf model`
+`rbf_model = svm.SVC(kernel='rbf')`
+
+`# Model fit and testing`
+`rbf_fit = rbf_model.fit(x_train,y_train)`
+
+`# Prediction with test data`
+`rbf_pred = rbf_fit.predict(x_test)`
+
+`# Calculating the accuracy`
+`print(metrics.accuracy_score(y_test,rbf_pred))`
+
+First, we apply the linear kernel in the training of the SVM and obtain the accuracy. We repeat the same process using the RBF kernel. The accuracy of the RBF kernel is far lower than the linear and it behaves like a majority predictor, predicting, in this case, all outputs as 1 on the test data input. The accuracy therefore comes to around 0.55.
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_3_screenshot.jpg)
