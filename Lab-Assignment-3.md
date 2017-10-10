@@ -131,3 +131,16 @@ We have used the wisconsin breast cancer dataset to implement our SVM on. The co
 First, we apply the linear kernel in the training of the SVM and obtain the accuracy. We repeat the same process using the RBF kernel. The accuracy of the RBF kernel is far lower than the linear and it behaves like a majority predictor, predicting, in this case, all outputs as 1 on the test data input. The accuracy therefore comes to around 0.55.
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_3_screenshot.jpg)
+
+# Task 4
+Write a program  
+Take Input of the project is one text file. Use the simple approach below to summarize a text file:
+* Read the file
+* Using Lemmatization, apply lemmatization on the remaining words
+* Using POS, remove all the verbs
+* Calculate the word frequency of the remaining words
+* Choose top five words that has been repeated most
+* Go through the original text that you had in the file
+* Find all the sentences with those most repeated words
+* Extract those sentences and concatenate
+* Enjoy the summarization
