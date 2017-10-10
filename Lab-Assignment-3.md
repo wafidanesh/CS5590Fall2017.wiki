@@ -223,3 +223,7 @@ Following figures demonstrate the output for corresponding steps in our program.
 After removing the verbs, punctuation and the following screenshot gives the output.
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_4_screenshot_verb_punct_removal.jpg)
+
+Finally, we concatenate the sentences having the most frequently used words. The following screenshot gives the output.
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_4_screenshot_remake_new_sentences.jpg)
