@@ -74,3 +74,16 @@ After reading in the given dataset using the pandas module, it was modified for 
 
 The clustering output is given in the figure below.
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_2_screenshot.jpg)
+
+# Task 3
+Implement SVM classification, 
+1. Choose one of the dataset using the datasets features in the scikit-learn(you should not select the same dataset in the class)
+2. Load the dataset
+3. According to your dataset, split the data to 20% testing data, 80% training data(you can also use any other number)
+4. Fit the model on the training data
+5. First apply linear kernel
+6. Apply the accuracy 
+7. Then apply RBF kernel instead of linear
+8. Report your view if changing the kernel affect the accuracy of your model
+
+### Solution:
