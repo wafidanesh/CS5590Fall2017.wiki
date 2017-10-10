@@ -71,3 +71,6 @@ After reading in the given dataset using the pandas module, it was modified for 
 `plt.xlabel('Annual Income k$')`
 `plt.ylabel('Spending Score(1-100)')`
 `plt.show()`
+
+The clustering output is given in the figure below.
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_2_screenshot.jpg)
