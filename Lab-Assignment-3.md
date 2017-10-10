@@ -35,4 +35,6 @@ We have chosen the Boston housing prices dataset for our linear regression routi
 `test_pred = mod_fit.predict(x_test)  # Prediction on the test set`
 `print(mod_fit.score(x_test,y_test))`
 
+Screenshot giving the accuracy on the training and test sets of our linear regression model is given below.
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_1_screenshot.jpg)
 
