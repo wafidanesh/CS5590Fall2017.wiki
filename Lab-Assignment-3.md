@@ -39,3 +39,7 @@ Screenshot giving the accuracy on the training and test sets of our linear regre
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/Lab%203/Prob_1_screenshot.jpg)
 
+# Task 2
+Implement Kmeans clustering on customers.csv file provided into five clusters.
+Dataset link: https://umkc.box.com/s/ksnolajzn2gzo1723grj4hztm7rc9pu9
+
