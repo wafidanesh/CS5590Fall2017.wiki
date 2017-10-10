@@ -7,7 +7,7 @@ Pick any dataset from the dataset sheet in class sheet and make one prediction m
 You can also pick dataset of your own.
 
 ### Solution:
-We have chosen the Boston housing prices dataset for our linear regression routine. The following code gives our implementation:
+We have chosen the Boston housing prices dataset for our linear regression routine. The following code gives our implementation.
 
 `from sklearn.linear_model import LinearRegression`
 `from sklearn.datasets import load_boston`
@@ -43,3 +43,31 @@ Screenshot giving the accuracy on the training and test sets of our linear regre
 Implement Kmeans clustering on customers.csv file provided into five clusters.
 Dataset link: https://umkc.box.com/s/ksnolajzn2gzo1723grj4hztm7rc9pu9
 
+### Solution:
+After reading in the given dataset using the pandas module, it was modified for clustering. The code implementing the clustering is given below.
+
+`import numpy as np`
+`import matplotlib.pyplot as plt`
+`import pandas as pd`
+
+`from sklearn.cluster import KMeans`
+
+`# Loading in the csv file`
+`customers = pd.read_csv('Customers.csv')`
+`X = np.array([customers['CustomerID'],customers['Age'],customers['Annual Income'],customers['Spending Score']])  # Manipulating the data`
+`X = X.T  # To make sure the columns represent features`
+
+`# Creating the clustering model`
+`model = KMeans(n_clusters=5,random_state=0)`
+
+`# Fitting the clustering model`
+`mod_fit = model.fit_predict(X)`
+`centers = model.cluster_centers_  # Obtaining the centroids`
+
+`# Plotting the clusters and centroids`
+`scat = plt.scatter(X[:,2],X[:,3],c=mod_fit)`
+`cent = plt.scatter(centers[:,2],centers[:,3],c='k',marker='o', linewidth = 7)`
+`plt.title('Clusters of Customers')`
+`plt.xlabel('Annual Income k$')`
+`plt.ylabel('Spending Score(1-100)')`
+`plt.show()`
