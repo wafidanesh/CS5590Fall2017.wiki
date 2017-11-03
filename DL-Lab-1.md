@@ -5,3 +5,25 @@ Due to the large size of the training, validation and test sets, the logistic re
 The graphical procedure of TensorFlow is visualized using TensorBoard.
 
 # Workflow
+
+The workflow followed to create the logistic regression classifier is outlined in the following steps.
+
+Step 1: Read in the MNIST dataset
+
+Step 2: Define parameters for the model
+
+Step 3: Create placeholders for features, ‘X’, and labels, ‘Y’
+
+Step 4: Create weights and bias, ‘w’ and ‘b’, for the logistic regression classifier
+
+Step 5: Predict ‘Y’ from ‘X’ and ‘w’, ‘b’
+
+Step 6: Define loss function
+
+Step 7: Define training optimizer
+
+Step 8: Train and test the model
+
+The TensorFlow workflow is captured using TensorBoard and is given below:
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20Lab%201/TensorBoard.png)
