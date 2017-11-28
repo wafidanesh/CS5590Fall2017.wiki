@@ -1,4 +1,4 @@
-The book review dataset was chosen, which contains both positive and negative reviews. Therefore, it is a binary classification problem.
+The book review dataset was chosen, which contains both positive and negative reviews. Therefore, it is a binary classification problem. Training was performed for 200 epochs and the model was evaluated on the dev set after 100 steps.
 
 The screenshot below shows the accuracy of our Artificial Neural Network model.
 
