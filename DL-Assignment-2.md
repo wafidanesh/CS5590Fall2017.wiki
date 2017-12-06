@@ -14,3 +14,6 @@ The training is performed using the train.py script on the train.csv.zip data an
 
 After completion of training, the model is used for prediction using predict.py on the new data contained in small_samples.csv. An output screenshot of this prediction is given below.
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20Assignment%202/predicted_cnn.jpg)
+
+# Evaluation
+We obtained a prediction accuracy of 0.9975 and a training accuracy of 0.99677
