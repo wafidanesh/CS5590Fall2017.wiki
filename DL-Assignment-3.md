@@ -16,3 +16,9 @@ A text classification (sentence classification to be exact) has been performed i
 # Workflow
 
 The dataset is split into a training and test set. During training, the accuracy is calculated at periodic intervals and once the training session ends, a set of parameters are obtained. With the trained parameters, the model is applied to the test set. The accuracy on the test set is further calculated.
+
+# Dataset
+
+The dataset is obtained from SFPD Crime Incident Reporting system. Data used is from 1/1/2003 to 5/13/2015. A sample of the dataset is given below.
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20Assignment%203/Dataset_sample.jpg)
