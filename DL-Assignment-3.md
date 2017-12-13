@@ -22,3 +22,25 @@ The dataset is split into a training and test set. During training, the accuracy
 The dataset is obtained from SFPD Crime Incident Reporting system. Data used is from 1/1/2003 to 5/13/2015. A sample of the dataset is given below.
 
 ![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20Assignment%203/Dataset_sample.jpg)
+
+# Parameters
+
+Parameters used in the training of the CNN, RNN and LSTM are stored in the training_config.json file.
+
+    "batch_size": 128,
+    "dropout_keep_prob": 0.5,
+    "embedding_dim": 300,
+    "evaluate_every": 200,
+    "filter_sizes": "3,4,5",
+    "hidden_unit": 300,
+    "l2_reg_lambda": 0.0,
+    "max_pool_size": 4,
+    "non_static": false,
+    "num_epochs": 1,
+    "num_filters": 32
+
+# Evaluation and Discussion
+
+We performed the text classification using the LSTM model and obtained a training accuracy of 0.9972, as shown in the screenshot below.
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20Assignment%203/LSTM_output_train.jpg)
