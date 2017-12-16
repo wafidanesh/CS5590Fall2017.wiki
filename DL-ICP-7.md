@@ -20,3 +20,8 @@ The score and the error were calculated for 500 iterations for both environments
 
 We changed the learning rate to 0.01 and again obtained the score and error for 500 iterations. They are given below.
 
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20ICP%207/Cartpolev0_score_lr0.01.jpg)
+### CartpPole score
+
+![](https://github.com/wafidanesh/CS5590Fall2017/blob/master/DL%20ICP%207/MountainCarv1_lr0.01.jpg)
+### MountainCar score
